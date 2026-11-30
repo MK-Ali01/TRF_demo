@@ -19,5 +19,5 @@ variable "container_name" {
 variable "external_port" {
   description = "Port on the host machine that maps to port 80 in the container"
   type        = number
-  default     = 8080
+  default     = 8081
 }
